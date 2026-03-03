@@ -1,0 +1,19 @@
+# Build
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.db
+*.cache
+
+# Rider
+.idea/
+
+# OS
+.DS_Store
+
+# Environment
+.env*
